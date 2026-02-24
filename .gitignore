@@ -38,6 +38,7 @@ env/
 *.png
 *.gif
 *.bmp
+!results/*.png
 !samples/.gitkeep
 
 # OS

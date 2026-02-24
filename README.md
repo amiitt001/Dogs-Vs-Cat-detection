@@ -26,6 +26,10 @@ Hybrid-Cat-Dog-Detection/
 ├── notebooks/
 │   └── cat.py             # Original Colab notebook (reference)
 ├── samples/               # Place sample images/videos here
+├── results/               # Training graphs & detection samples
+│   ├── accuracy.png
+│   ├── loss.png
+│   └── detection_sample.png
 ├── requirements.txt
 ├── LICENSE
 ├── .gitignore
@@ -98,10 +102,22 @@ MobileNetV2 (ImageNet, frozen) → GlobalAveragePooling2D → Dense(128, ReLU) �
 
 ## Results
 
+### Training Curves
+
+| Accuracy | Loss |
+|----------|------|
+| ![Model Accuracy](results/accuracy.png) | ![Model Loss](results/loss.png) |
+
 | Phase | Metric | Value |
 |-------|--------|-------|
-| Feature Extraction | Val Accuracy | ~97% |
-| Fine-Tuning | Val Accuracy | ~98% |
+| Feature Extraction | Val Accuracy | ~98.4% |
+| Fine-Tuning | Val Accuracy | ~99% |
+
+### Hybrid Detection Sample
+
+![Detection Sample](results/detection_sample.png)
+
+> YOLO detects the animal → CNN refines the classification as **CAT (0.98)** confidence.
 
 ## Technologies
 
