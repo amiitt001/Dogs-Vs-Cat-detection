@@ -2,6 +2,8 @@
 
 A hybrid deep learning system that combines **YOLOv8** for real-time object detection with a **fine-tuned MobileNetV2 CNN** for accurate cat/dog classification.
 
+Try the live [cat and dog detection app](https://amiitt.vercel.app/).
+
 ## Overview
 
 | Component | Role |
