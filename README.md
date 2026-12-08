@@ -132,3 +132,7 @@ MobileNetV2 (ImageNet, frozen) → GlobalAveragePooling2D → Dense(128, ReLU) �
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Portfolio: [amitverma.dev](https://www.amitverma.dev/)
